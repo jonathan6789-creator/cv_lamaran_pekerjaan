@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae | Nama Anda</title>
+    <style>
+        :root {
+            --primary-color: #2b4c7e;
+            --secondary-color: #4a7ab5;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-body: #f7fafc;
+            --bg-card: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        section {
+            background: var(--bg-card);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 3px solid #e2e8f0;
+            padding-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        /* Kontak & Data Diri */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .contact-item a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Ringkasan Profesional */
+        .summary-text {
+            font-size: 1.05rem;
+            color: #4a5568;
+        }
+
+        /* Pengalaman & Pendidikan */
+        .timeline-item {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .timeline-header h3 {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .timeline-company {
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        .timeline-date {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            background: #edf2f7;
+            padding: 2px 10px;
+            border-radius: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+            color: #4a5568;
+        }
+
+        ul li {
+            margin-bottom: 5px;
+        }
+
+        /* Keahlian */
+        .skills-container {
+            margin-bottom: 20px;
+        }
+
+        .skills-container h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--text-light);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-badge {
+            background: #edf2f7;
+            color: var(--text-dark);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .skill-badge.hard {
+            background: #e2e8f0;
+            color: var(--primary-color);
+        }
+
+        /* Sertifikasi */
+        .cert-list li {
+            list-style-type: none;
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        .cert-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #48bb78;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .timeline-header {
+                flex-direction: column;
+            }
+            .timeline-date {
+                margin-top: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / HERO -->
+    <header>
+        <h1>Nama Lengkap Anda</h1>
+        <p>Profil Profesional / Judul Pekerjaan Singkat</p>
+    </header>
+
+    <div class="container">
+
+        <!-- KONTAK & DATA DIRI -->
+        <section id="contact">
+            <h2>Kontak & Data Diri</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>Nomor Telepon</strong>
+                    <span>+62 857-1231-6735</span>
+                </div>
+                <div class="contact-item">
+                    <strong>Alamat Email</strong>
+                    <span>jojodi2006@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn</strong>
+                    <span><a href="https://linkedin.com/in/username" target="_blank">linkedin.com/in/username</a></span>
+                </div>
+                <div class="contact-item">
+                    <strong>Domisili</strong>
+                    <span>Kota, Indonesia</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- RINGKASAN PROFESIONAL -->
+        <section id="summary">
+            <h2>Ringkasan Profesional</h2>
+            <p class="summary-text">
+                Saya adalah seorang profesional di bidang IT yang berfokus pada pengodingan. Memiliki rekam jejak dalam bekerja di pergudangan serta berkomitmen untuk memberikan kontribusi terbaik bagi kemajuan operasional dan tim di lingkungan kerja baru.
+            </p>
+        </section>
+
+        <!-- PENGALAMAN KERJA -->
+        <section id="experience">
+            <h2>Pengalaman Kerja 2 tahun</h2>
+            
+            <!-- Jabatan Terbaru -->
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Intern</h3>
+                        <span class="timeline-company">Perusahaan X</span>
+                    </div>
+                    <span class="timeline-date">01-03-2012 - 07-06-2026</span>
+                </div>
+                <ul>
+                    <li>Memimpin dan bertanggung jawab atas [tugas utama atau proyek penting].</li>
+                    <li>Berhasil meningkatkan [metrik keberhasilan/pencapaian] sebesar [X% / nominal].</li>
+                    <li>Bekerja sama dengan tim lintas divisi untuk menyelaraskan [tujuan bisnis/operasional].</li>
+                </ul>
+            </div>
+
+            <!-- Jabatan Sebelumnya -->
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Intern</h3>
+                        <span class="timeline-company">Perusahaan Facebook</span>
+                    </div>
+                    <span class="timeline-date">10-06-2012 - 07-06-2026</span>
+                </div>
+                <ul>
+                    <li>Mengelola proses harian terkait [deskripsi pekerjaan].</li>
+                    <li>Menyelesaikan [masalah spesifik] yang berdampak pada efisiensi waktu/biaya tim.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- RIWAYAT PENDIDIKAN -->
+        <section id="education">
+            <h2>S1 IT</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>S1 - Teknik Informatika</h3>
+                        <span class="timeline-company">USM</span>
+                    </div>
+                    <span class="timeline-date">2012-2027</span>
+                </div>
+                <p style="color: var(--text-light); margin-top: -5px; margin-bottom: 5px;">IPK: 3.80 / 4.00</p>
+                <ul>
+                    <li>Pencapaian Akademik: Beasiswa Prestasi]</li>
+                    <li>Judul Skripsi/Tugas Akhir: "IRIS sebagai AI"</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- KEAHLIAN (SKILLS) -->
+        <section id="skills">
+            <h2>Keahlian coding</h2>
+            
+            <div class="skills-container">
+                <h3>Hard Skills</h3>
+                <div class="skills-list">
+                    <span class="skill-badge hard">Pemrograman</span>
+                    <span class="skill-badge hard">Pengodingan</span>
+                    <span class="skill-badge hard">Bug detector</span>
+                    <span class="skill-badge hard">Data Analysis</span>
+                    <span class="skill-badge hard">Project Management</span>
+                </div>
+            </div>
+
+            <div class="skills-container">
+                <h3>Soft Skills</h3>
+                <div class="skills-list">
+                    <span class="skill-badge">Komunikasi Efektif</span>
+                    <span class="skill-badge">Kerja Sama Tim</span>
+                    <span class="skill-badge">Problem Solving</span>
+                    <span class="skill-badge">Manajemen Waktu</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERTIFIKASI & PELATIHAN -->
+        <section id="certifications">
+            <h2>Sertifikasi & Pelatihan</h2>
+            <ul class="cert-list">
+                <li><strong></strong> - Penerbit Sertifikat (Tahun Terbit)</li>
+                <li><strong>Kursus komputer semarang</strong> - Gramedia 2012</li>
+                <li><strong>Sertifikasi IT Internasional</strong> - CISCO 2026</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Jonathan Antoni. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
